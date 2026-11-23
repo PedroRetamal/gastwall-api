@@ -1,6 +1,6 @@
 from fastapi import FastAPI
 from fastapi.middleware.cors import CORSMiddleware #importar cors para aceptar peticiones de otros dominios
-from routers import usuarios, categorias
+from routers import usuarios, categorias, cuentas, transacciones
 
 app = FastAPI(
     title="Gastwall API",
@@ -19,6 +19,8 @@ app.add_middleware(
 
 app.include_router(categorias.router, prefix="/categorias", tags=["categorias"])
 app.include_router(usuarios.router, prefix="/usuarios", tags=["usuarios"])
+app.include_router(cuentas.router, prefix="/cuentas", tags=["cuentas"])
+app.include_router(transacciones.router, prefix="/transacciones", tags=["transacciones"])
 
 @app.get("/")
 def root():
