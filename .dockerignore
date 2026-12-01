@@ -9,6 +9,5 @@ htmlcov/
 *.sqlite
 test_*.py
 conftest.py
-crear_tablas_test.py
 .git/
 .gitignore

@@ -1,19 +1,15 @@
-# Gastwall API
+# Gastwall API (Backend)
 
-Gastwall es una API RESTful para la gestión de finanzas personales. Permite a los usuarios registrar sus ingresos y gastos, crear categorías personalizadas y visualizar su estado financiero de forma simple y segura.
+API RESTful para la gestión de finanzas personales, construida con FastAPI, PostgreSQL y autenticación JWT.
 
 ## Tecnologías
-- **Backend:** Python, FastAPI
+- **Backend:** Python 3.12, FastAPI
 - **Base de Datos:** PostgreSQL, SQLAlchemy
-- **Seguridad:** JWT (JSON Web Tokens), Bcrypt
-- **Testing:** PyTest
+- **Seguridad:** JWT, Bcrypt
+- **Testing:** PyTest (6 tests de lógica de negocio)
 - **Infraestructura:** Docker, Docker Compose
 
-## Características del MVP
-- Registro e inicio de sesión de usuarios.
-- CRUD de categorías de ingresos y gastos.
-- Registro de transacciones (con fecha, monto, descripción y categoría).
-- Dashboard con el saldo total y transacciones recientes.
-
 ## Cómo ejecutar
-(Próximamente)
+Esta API forma parte del proyecto **Gastwall Full Stack**. 
+Para ver las instrucciones de instalación completas, visita el repositorio principal:
+**[Gastwall Fullstack](https://github.com/PedroRetamal/gastwall-fullstack)**
